@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
       name: name,
       roll_no: roll_no,
       email: email,
-      phone_no: phone_no,
+      phone_no: phone_no.trim() === '' ? null : phone_no_value,
       year_of_study: year_of_study
     };
 
