@@ -1,0 +1,75 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: url("./ChatGPT\ Image\ Aug\ 29\,\ 2025\,\ 03_39_52\ PM.767707a3dfac6b6aed78.png");
+  color: #03e9f4;
+  line-height: 1.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+main {
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+}
+h1 {
+  color:#03e9f4;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+.btn-submit {
+  display: block;
+  width: 100%;
+  background: none;
+  color: #03e9f4;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.btn-submit:hover {
+  background-color: rgb(130, 15, 15);
+}
+#message-container {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: 600;
+  display: none; /* Hidden by default */
+}
+#message-container.show {
+  display: block;
+}
+.message-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+.message-error {
+  background-color: #f8d7da;
+  color: #721c24;
+}
